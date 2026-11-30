@@ -1,296 +1,307 @@
 {
-  "humores": {
-    "images": [
-      "post-humores.jpg"
-    ],
-    "caption": "Aprender outro idioma é uma montanha-russa 🎢\n\nTem dia de empolgação, tem dia de branco na hora de falar e tem dia de comemorar quando a frase sai certinha. Errou de novo? Tudo bem, isso acontece com todo mundo!\n\nArara vai ser sua nova professora de idiomas. Em breve, novidades 🙂\n\n#aprenderidiomas #ingles #idiomas #estudoidiomas #inteligenciaartificial"
-  },
-  "carrossel": {
-    "images": [
-      "carrossel-1.jpg",
-      "carrossel-2.jpg",
-      "carrossel-3.jpg",
-      "carrossel-4.jpg",
-      "carrossel-5.jpg"
-    ],
-    "caption": "Deu branco na hora de falar inglês? Calma, acontece com todo mundo 😅\n\nSeparamos 3 momentos comuns e uma frase para cada um. Salve este post para consultar quando precisar e conte nos comentários qual desses já rolou com você!\n\nArara vai ser sua nova professora de idiomas. Em breve, novidades 🙂\n\n#aprenderidiomas #ingles #inglesfacil #estudoidiomas #inteligenciaartificial"
-  },
-  "treino": {
-    "images": [
-      "post-treino.jpg"
-    ],
-    "caption": "Deu branco na reunião por vídeo? 😅 Acontece com todo mundo!\n\nO segredo é treinar antes, falando em voz alta e recebendo a correção na hora 🎤\n\nArara vai ser sua nova professora de idiomas. Em breve, novidades 🙂\n\n#aprenderidiomas #ingles #idiomas #estudoidiomas #inteligenciaartificial"
-  },
-  "pio": {
-    "images": [
-      "posts/pio-1.jpg",
-      "posts/pio-2.jpg",
-      "posts/pio-3.jpg",
-      "posts/pio-4.jpg",
-      "posts/pio-5.jpg"
-    ],
-    "caption": "Entendeu a pergunta pela metade e travou? Calma, acontece com todo mundo 🦜\n\nEsse é o pio da semana: como pedir para repetir em 4 idiomas. Salva este post para a próxima reunião, viagem ou aula, e conta nos comentários qual idioma você quer ver no próximo!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #espanhol #frances #alemao"
-  },
-  "conheca": {
-    "images": [
-      "posts/conheca-1.jpg"
-    ],
-    "caption": "Prazer, eu sou a Arara 🦜\n\nGosto de conversar em voz alta, de errar sem ser julgada e de pedir café em francês. Não gosto de decoreba de gramática, de vergonha de errar e de reunião em inglês sem treino.\n\nE você, se identificou com algum? Conta nos comentários!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #inteligenciaartificial #estudoidiomas"
-  },
-  "exercicio": {
-    "images": [
-      "posts/exercicio-1.jpg",
-      "posts/exercicio-2.jpg"
-    ],
-    "caption": "Qual é a tradução de \"Eu acho que...\" em inglês? Pensa rápido 👀\n\nArrasta para o lado e confere a resposta. Conta nos comentários se você pousou certinho!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inglesfacil #estudoidiomas #inteligenciaartificial"
-  },
-  "humor": {
-    "images": [
-      "posts/humor-1.jpg"
-    ],
-    "caption": "Entendeu tudo, abriu a boca e deu branco 😅\n\nCalma, acontece com todo mundo. Respira, escolhe uma frase curtinha e solta o bico. Até arara muda de pena, e errar faz parte de aprender.\n\nMarca aquele amigo que sempre trava na hora de falar!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #humor #estudoidiomas"
-  },
-  "passos": {
-    "images": [
-      "posts/passos-1.jpg",
-      "posts/passos-2.jpg",
-      "posts/passos-3.jpg",
-      "posts/passos-4.jpg",
-      "posts/passos-5.jpg"
-    ],
-    "caption": "Como é treinar um idioma com a Arara? É mais simples do que parece 🦜\n\nEscolhe o idioma e o objetivo, conversa por voz com a tutora de IA, recebe a correção na hora e voa no seu ritmo, do primeiro passo até o C1.\n\nSalva este post para lembrar de tudo quando a Arara chegar!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inteligenciaartificial #estudoidiomas #tecnologia"
-  },
-  "girias": {
-    "images": [
-      "posts/girias-1.jpg"
-    ],
-    "caption": "Você aprendeu inglês na escola, mas ninguém contou isso aqui 😎\n\nQuatro gírias que você vai ouvir em série, música e rede social: no cap, slay, lowkey e ghosting. Qual delas você já usa? Conta nos comentários!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #girias #inglesfacil #estudoidiomas"
-  },
-  "quiz": {
-    "images": [
-      "posts/quiz-1.jpg",
-      "posts/quiz-2.jpg",
-      "posts/quiz-3.jpg",
-      "posts/quiz-4.jpg",
-      "posts/quiz-5.jpg"
-    ],
-    "caption": "Que tipo de arara você é? 🦜\n\nDecoreba, Travada, Constante ou de Ouvido? Arrasta para o lado, descobre o seu perfil e conta nos comentários qual combina mais com você. Marca um amigo que é a cara de um deles!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #teste #estudoidiomas"
-  },
-  "conta": {
-    "images": [
-      "posts/conta-1.jpg",
-      "posts/conta-2.jpg",
-      "posts/conta-3.jpg",
-      "posts/conta-4.jpg",
-      "posts/conta-5.jpg"
-    ],
-    "caption": "Terminou de comer e travou na hora de pedir a conta? 🍽️\n\nEsse é o pio da semana: como pedir a conta em 4 idiomas. Salva este post para a próxima viagem e conta nos comentários qual idioma você quer ver no próximo!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #espanhol #frances #italiano"
-  },
-  "banheiro": {
-    "images": [
-      "posts/banheiro-1.jpg",
-      "posts/banheiro-2.jpg"
-    ],
-    "caption": "Está viajando e precisa achar o banheiro? Pensa rápido 👀\n\nQual é a tradução de \"Onde fica o banheiro?\" em inglês? Arrasta para o lado e confere a resposta. Conta nos comentários se você pousou certinho!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inglesfacil #viagem #estudoidiomas"
-  },
-  "tutor": {
-    "images": [
-      "posts/tutor-1.jpg"
-    ],
-    "caption": "Essa é a tutora de IA que vai treinar você na Arara 🦜\n\nEla gosta de repetir quantas vezes você precisar, corrige com carinho e explica em português. Não gosta de julgar o seu erro, de ter pressa e de deixar você travado.\n\nQual dessas coisas você mais quer numa professora? Conta nos comentários!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inteligenciaartificial #idiomas #tecnologia"
-  },
-  "humor2": {
-    "images": [
-      "posts/humor2-1.jpg"
-    ],
-    "caption": "Acertou a frase em outro idioma e ninguém viu? 😅\n\nComemora do mesmo jeito. Cada acerto é um voo a mais, mesmo sem plateia.\n\nMarca aquele amigo que merece comemorar!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #humor #estudoidiomas"
-  },
-  "falsos": {
-    "images": [
-      "posts/falsos-1.jpg",
-      "posts/falsos-2.jpg",
-      "posts/falsos-3.jpg",
-      "posts/falsos-4.jpg",
-      "posts/falsos-5.jpg"
-    ],
-    "caption": "Parece português, mas não é 😅\n\nQuatro falsos amigos do inglês que enganam todo mundo: actually, pretend, library e exit. Qual deles já te pegou? Conta nos comentários e salva este post para não cair de novo!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #falsosamigos #inglesfacil #estudoidiomas"
-  },
-  "obrigado": {
-    "images": [
-      "posts/obrigado-1.jpg",
-      "posts/obrigado-2.jpg"
-    ],
-    "caption": "Agradecer é a primeira coisa que todo viajante aprende 🙏\n\nAqui vai o obrigado em 6 idiomas e a resposta de nada, para você usar em qualquer lugar. Arrasta para o lado, salva e conta nos comentários qual você já sabia!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #viagem #estudoidiomas"
-  },
-  "quiz2": {
-    "images": [
-      "posts/quiz2-1.jpg",
-      "posts/quiz2-2.jpg",
-      "posts/quiz2-3.jpg",
-      "posts/quiz2-4.jpg",
-      "posts/quiz2-5.jpg"
-    ],
-    "caption": "Que tipo de arara você é? Parte 2 🦜\n\nCuriosa, Sociável, Perfeccionista ou Aventureira? Arrasta para o lado, descobre o seu perfil e conta nos comentários qual combina mais com você. Marca um amigo que é a cara de um deles!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #teste #estudoidiomas"
-  },
-  "enem": {
-    "images": [
-      "posts/enem-1.jpg",
-      "posts/enem-2.jpg",
-      "posts/enem-3.jpg",
-      "posts/enem-4.jpg",
-      "posts/enem-5.jpg"
-    ],
-    "caption": "Vai fazer o Enem neste domingo? 📝\n\nSão só 5 questões de inglês ou espanhol, mas dá pra chegar mais tranquilo. Neste carrossel estão 3 dicas rápidas para a prova de idioma.\n\nSalva este post para ler de novo antes de entrar na sala.\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#enem #enem2026 #aprenderidiomas #ingles #espanhol"
-  },
-  "rara-estreia": {
-    "images": [
-      "posts/rara-estreia-1.jpg",
-      "posts/rara-estreia-2.jpg",
-      "posts/rara-estreia-3.jpg",
-      "posts/rara-estreia-4.jpg",
-      "posts/rara-estreia-5.jpg"
-    ],
-    "caption": "Prazer, eu sou a Rara 👋\n\nsou sua tutora de IA e vou treinar conversa com você sem pressão\neu já fui uma papagaia daquelas, então sei bem como é travar\n\nbora de novo?\n\nmanda esse post pra um colega que trava na hora de falar inglês\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #aprenderinglês #inglêsfalado #idiomas #tutoradeia"
-  },
-  "pio-restaurante": {
-    "images": [
-      "posts/pio-restaurante-1.jpg",
-      "posts/pio-restaurante-2.jpg",
-      "posts/pio-restaurante-3.jpg",
-      "posts/pio-restaurante-4.jpg",
-      "posts/pio-restaurante-5.jpg",
-      "posts/pio-restaurante-6.jpg",
-      "posts/pio-restaurante-7.jpg"
-    ],
-    "caption": "cinco frases pra você pedir no restaurante em inglês sem travar 🍽️\n\nsalva esse carrossel pra próxima viagem\ne manda pro amigo que ainda pede a conta em português hahaha\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #inglêsviagem #aprenderinglês #frasesemingles #tutoradeia"
-  },
-  "mico-porta": {
-    "images": [
-      "posts/mico-porta-1.jpg",
-      "posts/mico-porta-2.jpg",
-      "posts/mico-porta-3.jpg",
-      "posts/mico-porta-4.jpg",
-      "posts/mico-porta-5.jpg"
-    ],
-    "caption": "eu e a porta da cafeteria, uma história de amor e ódio 😅\n\npush é empurrar, e eu descobri do pior jeito, com a capivara e a onça assistindo\n\nsalva esse post pra não passar o mesmo mico\ne manda pra quem também puxa porta de empurrar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #aprenderinglês #inglêsfalado #idiomas #tutoradeia"
-  },
-  "rara-ficha": {
-    "images": [
-      "posts/rara-ficha-1.jpg"
-    ],
-    "caption": "hoje a gente apresenta a Rara, a tutora de IA que vai treinar conversa com você 🎧\n\nela gosta de café, de quando você tenta de novo e de piada ruim\nnão gosta de silêncio no microfone\n\ncomenta aí o que mais trava você na hora de falar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #conheçaaequipe #aprenderinglês #idiomas #tutoradeia"
-  },
-  "rara-plantao": {
-    "images": [
-      "posts/rara-plantao-1.jpg"
-    ],
-    "caption": "primeiro dia no cargo e eu já tô suando\ntutora em treinamento, humor nervosa mas tentando\n\ncomenta aí qual seria o seu humor de hoje\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #plantaodarara #aprenderinglês #idiomas #tutoradeia"
-  },
-  "rara-saudacoes": {
-    "images": [
-      "posts/rara-saudacoes-1.jpg",
-      "posts/rara-saudacoes-2.jpg",
-      "posts/rara-saudacoes-3.jpg",
-      "posts/rara-saudacoes-4.jpg",
-      "posts/rara-saudacoes-5.jpg",
-      "posts/rara-saudacoes-6.jpg"
-    ],
-    "caption": "hoje é o Dia Mundial da Saudação, e a Rara deu a volta ao mundo pra dizer oi 👋\n\nhello, hola, bonjour, hallo e ciao\ncada um com um cenário e um jeitinho de cumprimentar\n\nmanda pro amigo que só sabe dizer hello\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #diamundialdasaudação #idiomas #aprenderidiomas #tutoradeia"
-  },
-  "pio-japones": {
-    "images": [
-      "posts/pio-japones-1.jpg",
-      "posts/pio-japones-2.jpg",
-      "posts/pio-japones-3.jpg",
-      "posts/pio-japones-4.jpg",
-      "posts/pio-japones-5.jpg"
-    ],
-    "caption": "hoje é feriado no Japão e o motivo é lindo 🇯🇵\n\no Kinrō Kansha no Hi é o dia de agradecer o trabalho de todo mundo\naproveitei e separei 3 frases que todo escritório japonês escuta\n\nsalva pra quando chegar a sua vez de usar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #japones #trabalharnojapao #idiomas #nihongo"
-  },
-  "como-funciona-1": {
-    "images": [
-      "posts/como-funciona-1-1.jpg",
-      "posts/como-funciona-1-2.jpg",
-      "posts/como-funciona-1-3.jpg",
-      "posts/como-funciona-1-4.jpg",
-      "posts/como-funciona-1-5.jpg",
-      "posts/como-funciona-1-6.jpg"
-    ],
-    "caption": "você já entrou numa conversa em outro idioma sem saber o que dizer? 🎯\n\ncomigo cada conversa começa com uma missão, 3 expressões pra você tentar usar\ne se travar, eu ajudo no meio do caminho, sem julgamento\n\nsalva esse post pra entender como a gente vai treinar junto\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #conversacao #idiomas #tutoradeia"
-  },
-  "mico-t2": {
-    "images": [
-      "posts/mico-t2-1.jpg",
-      "posts/mico-t2-2.jpg",
-      "posts/mico-t2-3.jpg",
-      "posts/mico-t2-4.jpg",
-      "posts/mico-t2-5.jpg"
-    ],
-    "caption": "eu falando o melhor inglês da minha vida, só que no mudo 🙈\na call inteira ficou me olhando e ninguém me ouviu\na onça até apontou pra própria orelha pedindo pra eu ligar o som, e eu achei que era elogio\n\nbora de novo?\n\nmanda pra quem já fez um discurso inteiro no mudo\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #reuniaoonline #idiomas #falearara"
-  },
-  "thanksgiving": {
-    "images": [
-      "posts/thanksgiving-1.jpg",
-      "posts/thanksgiving-2.jpg",
-      "posts/thanksgiving-3.jpg",
-      "posts/thanksgiving-4.jpg",
-      "posts/thanksgiving-5.jpg",
-      "posts/thanksgiving-6.jpg"
-    ],
-    "caption": "hoje é Thanksgiving nos Estados Unidos 🥧\n\né o dia em que a família se junta pra jantar e agradecer\nse um dia te chamarem, você já chega sabendo o que dizer\n\nsalva pra treinar antes do convite\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #thanksgiving #idiomas #inglesparaviagem"
-  },
-  "falso-blackfriday": {
-    "images": [
-      "posts/falso-blackfriday-1.jpg",
-      "posts/falso-blackfriday-2.jpg",
-      "posts/falso-blackfriday-3.jpg",
-      "posts/falso-blackfriday-4.jpg",
-      "posts/falso-blackfriday-5.jpg",
-      "posts/falso-blackfriday-6.jpg"
-    ],
-    "caption": "Black Friday chegou e o inglês da loja tem armadilha 🛍️\n\ntem palavra que parece português e faz você puxar a porta errada\n4 falsos amigos pra comprar sem passar vergonha\n\nmanda pro amigo que vai às compras lá fora\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #falsosamigos #blackfriday #idiomas"
-  },
-  "traduz-ponta-lingua": {
-    "images": [
-      "posts/traduz-ponta-lingua-1.jpg",
-      "posts/traduz-ponta-lingua-2.jpg",
-      "posts/traduz-ponta-lingua-3.jpg",
-      "posts/traduz-ponta-lingua-4.jpg",
-      "posts/traduz-ponta-lingua-5.jpg",
-      "posts/traduz-ponta-lingua-6.jpg"
-    ],
-    "caption": "sabe quando a palavra some bem na hora de falar? 😅\nem vários idiomas a gente diz a mesma coisa, tá na ponta da língua\ncomenta a letra que você escolheu antes de ver a resposta\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #espanhol #frances #idiomas"
-  },
-  "rara-saudacoes-v2": {
-    "images": [
-      "posts/rara-saudacoes-v2-1.jpg",
-      "posts/rara-saudacoes-v2-2.jpg",
-      "posts/rara-saudacoes-v2-3.jpg",
-      "posts/rara-saudacoes-v2-4.jpg",
-      "posts/rara-saudacoes-v2-5.jpg",
-      "posts/rara-saudacoes-v2-6.jpg"
-    ],
-    "caption": "hoje é o Dia Mundial da Saudação, e a Rara deu a volta ao mundo pra dizer oi 👋\n\nhello, hola, bonjour, hallo e ciao\ncada um com um cenário e um jeitinho de cumprimentar\n\nmanda pro amigo que só sabe dizer hello\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #diamundialdasaudação #idiomas #aprenderidiomas #tutoradeia"
-  },
-  "como-funciona-2": {
-    "images": [
-      "posts/como-funciona-2-1.jpg",
-      "posts/como-funciona-2-2.jpg",
-      "posts/como-funciona-2-3.jpg",
-      "posts/como-funciona-2-4.jpg",
-      "posts/como-funciona-2-5.jpg",
-      "posts/como-funciona-2-6.jpg"
-    ],
-    "caption": "cada pessoa aprende idioma por um motivo diferente, e é por isso que a trilha da Arara começa pelo seu 🎯\n\nprimeiro você conta o seu objetivo, depois faz um teste curto de nível, e aí a trilha se ajusta ao seu cargo ou à sua meta\n\nsalva pra lembrar como funciona quando o app chegar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #inglesparatrabalho #falearara"
-  },
-  "mico-t3": {
-    "images": [
-      "posts/mico-t3-1.jpg",
-      "posts/mico-t3-2.jpg",
-      "posts/mico-t3-3.jpg",
-      "posts/mico-t3-4.jpg",
-      "posts/mico-t3-5.jpg"
-    ],
-    "caption": "minha primeira entrevista de emprego em inglês, e eu suando antes mesmo de entrar na sala 😅\n\na capivara do lado estava tão calma que parecia de férias, aí ela me ofereceu um chá e disse pra eu respirar e soltar o bico\nfuncionou tão bem que eu quase dormi na sala de espera\n\ncomenta aí qual pergunta de entrevista mais te trava\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #entrevistadeemprego #inglesparatrabalho #falearara"
-  }
+ "humores": {
+  "images": [
+   "post-humores.jpg"
+  ],
+  "caption": "Aprender outro idioma é uma montanha-russa 🎢\n\nTem dia de empolgação, tem dia de branco na hora de falar e tem dia de comemorar quando a frase sai certinha. Errou de novo? Tudo bem, isso acontece com todo mundo!\n\nArara vai ser sua nova professora de idiomas. Em breve, novidades 🙂\n\n#aprenderidiomas #ingles #idiomas #estudoidiomas #inteligenciaartificial"
+ },
+ "carrossel": {
+  "images": [
+   "carrossel-1.jpg",
+   "carrossel-2.jpg",
+   "carrossel-3.jpg",
+   "carrossel-4.jpg",
+   "carrossel-5.jpg"
+  ],
+  "caption": "Deu branco na hora de falar inglês? Calma, acontece com todo mundo 😅\n\nSeparamos 3 momentos comuns e uma frase para cada um. Salve este post para consultar quando precisar e conte nos comentários qual desses já rolou com você!\n\nArara vai ser sua nova professora de idiomas. Em breve, novidades 🙂\n\n#aprenderidiomas #ingles #inglesfacil #estudoidiomas #inteligenciaartificial"
+ },
+ "treino": {
+  "images": [
+   "post-treino.jpg"
+  ],
+  "caption": "Deu branco na reunião por vídeo? 😅 Acontece com todo mundo!\n\nO segredo é treinar antes, falando em voz alta e recebendo a correção na hora 🎤\n\nArara vai ser sua nova professora de idiomas. Em breve, novidades 🙂\n\n#aprenderidiomas #ingles #idiomas #estudoidiomas #inteligenciaartificial"
+ },
+ "pio": {
+  "images": [
+   "posts/pio-1.jpg",
+   "posts/pio-2.jpg",
+   "posts/pio-3.jpg",
+   "posts/pio-4.jpg",
+   "posts/pio-5.jpg"
+  ],
+  "caption": "Entendeu a pergunta pela metade e travou? Calma, acontece com todo mundo 🦜\n\nEsse é o pio da semana: como pedir para repetir em 4 idiomas. Salva este post para a próxima reunião, viagem ou aula, e conta nos comentários qual idioma você quer ver no próximo!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #espanhol #frances #alemao"
+ },
+ "conheca": {
+  "images": [
+   "posts/conheca-1.jpg"
+  ],
+  "caption": "Prazer, eu sou a Arara 🦜\n\nGosto de conversar em voz alta, de errar sem ser julgada e de pedir café em francês. Não gosto de decoreba de gramática, de vergonha de errar e de reunião em inglês sem treino.\n\nE você, se identificou com algum? Conta nos comentários!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #inteligenciaartificial #estudoidiomas"
+ },
+ "exercicio": {
+  "images": [
+   "posts/exercicio-1.jpg",
+   "posts/exercicio-2.jpg"
+  ],
+  "caption": "Qual é a tradução de \"Eu acho que...\" em inglês? Pensa rápido 👀\n\nArrasta para o lado e confere a resposta. Conta nos comentários se você pousou certinho!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inglesfacil #estudoidiomas #inteligenciaartificial"
+ },
+ "humor": {
+  "images": [
+   "posts/humor-1.jpg"
+  ],
+  "caption": "Entendeu tudo, abriu a boca e deu branco 😅\n\nCalma, acontece com todo mundo. Respira, escolhe uma frase curtinha e solta o bico. Até arara muda de pena, e errar faz parte de aprender.\n\nMarca aquele amigo que sempre trava na hora de falar!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #humor #estudoidiomas"
+ },
+ "passos": {
+  "images": [
+   "posts/passos-1.jpg",
+   "posts/passos-2.jpg",
+   "posts/passos-3.jpg",
+   "posts/passos-4.jpg",
+   "posts/passos-5.jpg"
+  ],
+  "caption": "Como é treinar um idioma com a Arara? É mais simples do que parece 🦜\n\nEscolhe o idioma e o objetivo, conversa por voz com a tutora de IA, recebe a correção na hora e voa no seu ritmo, do primeiro passo até o C1.\n\nSalva este post para lembrar de tudo quando a Arara chegar!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inteligenciaartificial #estudoidiomas #tecnologia"
+ },
+ "girias": {
+  "images": [
+   "posts/girias-1.jpg"
+  ],
+  "caption": "Você aprendeu inglês na escola, mas ninguém contou isso aqui 😎\n\nQuatro gírias que você vai ouvir em série, música e rede social: no cap, slay, lowkey e ghosting. Qual delas você já usa? Conta nos comentários!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #girias #inglesfacil #estudoidiomas"
+ },
+ "quiz": {
+  "images": [
+   "posts/quiz-1.jpg",
+   "posts/quiz-2.jpg",
+   "posts/quiz-3.jpg",
+   "posts/quiz-4.jpg",
+   "posts/quiz-5.jpg"
+  ],
+  "caption": "Que tipo de arara você é? 🦜\n\nDecoreba, Travada, Constante ou de Ouvido? Arrasta para o lado, descobre o seu perfil e conta nos comentários qual combina mais com você. Marca um amigo que é a cara de um deles!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #teste #estudoidiomas"
+ },
+ "conta": {
+  "images": [
+   "posts/conta-1.jpg",
+   "posts/conta-2.jpg",
+   "posts/conta-3.jpg",
+   "posts/conta-4.jpg",
+   "posts/conta-5.jpg"
+  ],
+  "caption": "Terminou de comer e travou na hora de pedir a conta? 🍽️\n\nEsse é o pio da semana: como pedir a conta em 4 idiomas. Salva este post para a próxima viagem e conta nos comentários qual idioma você quer ver no próximo!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #espanhol #frances #italiano"
+ },
+ "banheiro": {
+  "images": [
+   "posts/banheiro-1.jpg",
+   "posts/banheiro-2.jpg"
+  ],
+  "caption": "Está viajando e precisa achar o banheiro? Pensa rápido 👀\n\nQual é a tradução de \"Onde fica o banheiro?\" em inglês? Arrasta para o lado e confere a resposta. Conta nos comentários se você pousou certinho!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inglesfacil #viagem #estudoidiomas"
+ },
+ "tutor": {
+  "images": [
+   "posts/tutor-1.jpg"
+  ],
+  "caption": "Essa é a tutora de IA que vai treinar você na Arara 🦜\n\nEla gosta de repetir quantas vezes você precisar, corrige com carinho e explica em português. Não gosta de julgar o seu erro, de ter pressa e de deixar você travado.\n\nQual dessas coisas você mais quer numa professora? Conta nos comentários!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #inteligenciaartificial #idiomas #tecnologia"
+ },
+ "humor2": {
+  "images": [
+   "posts/humor2-1.jpg"
+  ],
+  "caption": "Acertou a frase em outro idioma e ninguém viu? 😅\n\nComemora do mesmo jeito. Cada acerto é um voo a mais, mesmo sem plateia.\n\nMarca aquele amigo que merece comemorar!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #humor #estudoidiomas"
+ },
+ "falsos": {
+  "images": [
+   "posts/falsos-1.jpg",
+   "posts/falsos-2.jpg",
+   "posts/falsos-3.jpg",
+   "posts/falsos-4.jpg",
+   "posts/falsos-5.jpg"
+  ],
+  "caption": "Parece português, mas não é 😅\n\nQuatro falsos amigos do inglês que enganam todo mundo: actually, pretend, library e exit. Qual deles já te pegou? Conta nos comentários e salva este post para não cair de novo!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #falsosamigos #inglesfacil #estudoidiomas"
+ },
+ "obrigado": {
+  "images": [
+   "posts/obrigado-1.jpg",
+   "posts/obrigado-2.jpg"
+  ],
+  "caption": "Agradecer é a primeira coisa que todo viajante aprende 🙏\n\nAqui vai o obrigado em 6 idiomas e a resposta de nada, para você usar em qualquer lugar. Arrasta para o lado, salva e conta nos comentários qual você já sabia!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #viagem #estudoidiomas"
+ },
+ "quiz2": {
+  "images": [
+   "posts/quiz2-1.jpg",
+   "posts/quiz2-2.jpg",
+   "posts/quiz2-3.jpg",
+   "posts/quiz2-4.jpg",
+   "posts/quiz2-5.jpg"
+  ],
+  "caption": "Que tipo de arara você é? Parte 2 🦜\n\nCuriosa, Sociável, Perfeccionista ou Aventureira? Arrasta para o lado, descobre o seu perfil e conta nos comentários qual combina mais com você. Marca um amigo que é a cara de um deles!\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #teste #estudoidiomas"
+ },
+ "enem": {
+  "images": [
+   "posts/enem-1.jpg",
+   "posts/enem-2.jpg",
+   "posts/enem-3.jpg",
+   "posts/enem-4.jpg",
+   "posts/enem-5.jpg"
+  ],
+  "caption": "Vai fazer o Enem neste domingo? 📝\n\nSão só 5 questões de inglês ou espanhol, mas dá pra chegar mais tranquilo. Neste carrossel estão 3 dicas rápidas para a prova de idioma.\n\nSalva este post para ler de novo antes de entrar na sala.\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#enem #enem2026 #aprenderidiomas #ingles #espanhol"
+ },
+ "rara-estreia": {
+  "images": [
+   "posts/rara-estreia-1.jpg",
+   "posts/rara-estreia-2.jpg",
+   "posts/rara-estreia-3.jpg",
+   "posts/rara-estreia-4.jpg",
+   "posts/rara-estreia-5.jpg"
+  ],
+  "caption": "Prazer, eu sou a Rara 👋\n\nsou sua tutora de IA e vou treinar conversa com você sem pressão\neu já fui uma papagaia daquelas, então sei bem como é travar\n\nbora de novo?\n\nmanda esse post pra um colega que trava na hora de falar inglês\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #aprenderinglês #inglêsfalado #idiomas #tutoradeia"
+ },
+ "pio-restaurante": {
+  "images": [
+   "posts/pio-restaurante-1.jpg",
+   "posts/pio-restaurante-2.jpg",
+   "posts/pio-restaurante-3.jpg",
+   "posts/pio-restaurante-4.jpg",
+   "posts/pio-restaurante-5.jpg",
+   "posts/pio-restaurante-6.jpg",
+   "posts/pio-restaurante-7.jpg"
+  ],
+  "caption": "cinco frases pra você pedir no restaurante em inglês sem travar 🍽️\n\nsalva esse carrossel pra próxima viagem\ne manda pro amigo que ainda pede a conta em português hahaha\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #inglêsviagem #aprenderinglês #frasesemingles #tutoradeia"
+ },
+ "mico-porta": {
+  "images": [
+   "posts/mico-porta-1.jpg",
+   "posts/mico-porta-2.jpg",
+   "posts/mico-porta-3.jpg",
+   "posts/mico-porta-4.jpg",
+   "posts/mico-porta-5.jpg"
+  ],
+  "caption": "eu e a porta da cafeteria, uma história de amor e ódio 😅\n\npush é empurrar, e eu descobri do pior jeito, com a capivara e a onça assistindo\n\nsalva esse post pra não passar o mesmo mico\ne manda pra quem também puxa porta de empurrar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #aprenderinglês #inglêsfalado #idiomas #tutoradeia"
+ },
+ "rara-ficha": {
+  "images": [
+   "posts/rara-ficha-1.jpg"
+  ],
+  "caption": "hoje a gente apresenta a Rara, a tutora de IA que vai treinar conversa com você 🎧\n\nela gosta de café, de quando você tenta de novo e de piada ruim\nnão gosta de silêncio no microfone\n\ncomenta aí o que mais trava você na hora de falar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #conheçaaequipe #aprenderinglês #idiomas #tutoradeia"
+ },
+ "rara-plantao": {
+  "images": [
+   "posts/rara-plantao-1.jpg"
+  ],
+  "caption": "primeiro dia no cargo e eu já tô suando\ntutora em treinamento, humor nervosa mas tentando\n\ncomenta aí qual seria o seu humor de hoje\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #plantaodarara #aprenderinglês #idiomas #tutoradeia"
+ },
+ "rara-saudacoes": {
+  "images": [
+   "posts/rara-saudacoes-1.jpg",
+   "posts/rara-saudacoes-2.jpg",
+   "posts/rara-saudacoes-3.jpg",
+   "posts/rara-saudacoes-4.jpg",
+   "posts/rara-saudacoes-5.jpg",
+   "posts/rara-saudacoes-6.jpg"
+  ],
+  "caption": "hoje é o Dia Mundial da Saudação, e a Rara deu a volta ao mundo pra dizer oi 👋\n\nhello, hola, bonjour, hallo e ciao\ncada um com um cenário e um jeitinho de cumprimentar\n\nmanda pro amigo que só sabe dizer hello\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #diamundialdasaudação #idiomas #aprenderidiomas #tutoradeia"
+ },
+ "pio-japones": {
+  "images": [
+   "posts/pio-japones-1.jpg",
+   "posts/pio-japones-2.jpg",
+   "posts/pio-japones-3.jpg",
+   "posts/pio-japones-4.jpg",
+   "posts/pio-japones-5.jpg"
+  ],
+  "caption": "hoje é feriado no Japão e o motivo é lindo 🇯🇵\n\no Kinrō Kansha no Hi é o dia de agradecer o trabalho de todo mundo\naproveitei e separei 3 frases que todo escritório japonês escuta\n\nsalva pra quando chegar a sua vez de usar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #japones #trabalharnojapao #idiomas #nihongo"
+ },
+ "como-funciona-1": {
+  "images": [
+   "posts/como-funciona-1-1.jpg",
+   "posts/como-funciona-1-2.jpg",
+   "posts/como-funciona-1-3.jpg",
+   "posts/como-funciona-1-4.jpg",
+   "posts/como-funciona-1-5.jpg",
+   "posts/como-funciona-1-6.jpg"
+  ],
+  "caption": "você já entrou numa conversa em outro idioma sem saber o que dizer? 🎯\n\ncomigo cada conversa começa com uma missão, 3 expressões pra você tentar usar\ne se travar, eu ajudo no meio do caminho, sem julgamento\n\nsalva esse post pra entender como a gente vai treinar junto\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #conversacao #idiomas #tutoradeia"
+ },
+ "mico-t2": {
+  "images": [
+   "posts/mico-t2-1.jpg",
+   "posts/mico-t2-2.jpg",
+   "posts/mico-t2-3.jpg",
+   "posts/mico-t2-4.jpg",
+   "posts/mico-t2-5.jpg"
+  ],
+  "caption": "eu falando o melhor inglês da minha vida, só que no mudo 🙈\na call inteira ficou me olhando e ninguém me ouviu\na onça até apontou pra própria orelha pedindo pra eu ligar o som, e eu achei que era elogio\n\nbora de novo?\n\nmanda pra quem já fez um discurso inteiro no mudo\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #reuniaoonline #idiomas #falearara"
+ },
+ "thanksgiving": {
+  "images": [
+   "posts/thanksgiving-1.jpg",
+   "posts/thanksgiving-2.jpg",
+   "posts/thanksgiving-3.jpg",
+   "posts/thanksgiving-4.jpg",
+   "posts/thanksgiving-5.jpg",
+   "posts/thanksgiving-6.jpg"
+  ],
+  "caption": "hoje é Thanksgiving nos Estados Unidos 🥧\n\né o dia em que a família se junta pra jantar e agradecer\nse um dia te chamarem, você já chega sabendo o que dizer\n\nsalva pra treinar antes do convite\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #thanksgiving #idiomas #inglesparaviagem"
+ },
+ "falso-blackfriday": {
+  "images": [
+   "posts/falso-blackfriday-1.jpg",
+   "posts/falso-blackfriday-2.jpg",
+   "posts/falso-blackfriday-3.jpg",
+   "posts/falso-blackfriday-4.jpg",
+   "posts/falso-blackfriday-5.jpg",
+   "posts/falso-blackfriday-6.jpg"
+  ],
+  "caption": "Black Friday chegou e o inglês da loja tem armadilha 🛍️\n\ntem palavra que parece português e faz você puxar a porta errada\n4 falsos amigos pra comprar sem passar vergonha\n\nmanda pro amigo que vai às compras lá fora\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #falsosamigos #blackfriday #idiomas"
+ },
+ "traduz-ponta-lingua": {
+  "images": [
+   "posts/traduz-ponta-lingua-1.jpg",
+   "posts/traduz-ponta-lingua-2.jpg",
+   "posts/traduz-ponta-lingua-3.jpg",
+   "posts/traduz-ponta-lingua-4.jpg",
+   "posts/traduz-ponta-lingua-5.jpg",
+   "posts/traduz-ponta-lingua-6.jpg"
+  ],
+  "caption": "sabe quando a palavra some bem na hora de falar? 😅\nem vários idiomas a gente diz a mesma coisa, tá na ponta da língua\ncomenta a letra que você escolheu antes de ver a resposta\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #espanhol #frances #idiomas"
+ },
+ "rara-saudacoes-v2": {
+  "images": [
+   "posts/rara-saudacoes-v2-1.jpg",
+   "posts/rara-saudacoes-v2-2.jpg",
+   "posts/rara-saudacoes-v2-3.jpg",
+   "posts/rara-saudacoes-v2-4.jpg",
+   "posts/rara-saudacoes-v2-5.jpg",
+   "posts/rara-saudacoes-v2-6.jpg"
+  ],
+  "caption": "hoje é o Dia Mundial da Saudação, e a Rara deu a volta ao mundo pra dizer oi 👋\n\nhello, hola, bonjour, hallo e ciao\ncada um com um cenário e um jeitinho de cumprimentar\n\nmanda pro amigo que só sabe dizer hello\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#falearara #diamundialdasaudação #idiomas #aprenderidiomas #tutoradeia"
+ },
+ "como-funciona-2": {
+  "images": [
+   "posts/como-funciona-2-1.jpg",
+   "posts/como-funciona-2-2.jpg",
+   "posts/como-funciona-2-3.jpg",
+   "posts/como-funciona-2-4.jpg",
+   "posts/como-funciona-2-5.jpg",
+   "posts/como-funciona-2-6.jpg"
+  ],
+  "caption": "cada pessoa aprende idioma por um motivo diferente, e é por isso que a trilha da Arara começa pelo seu 🎯\n\nprimeiro você conta o seu objetivo, depois faz um teste curto de nível, e aí a trilha se ajusta ao seu cargo ou à sua meta\n\nsalva pra lembrar como funciona quando o app chegar\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #idiomas #inglesparatrabalho #falearara"
+ },
+ "mico-t3": {
+  "images": [
+   "posts/mico-t3-1.jpg",
+   "posts/mico-t3-2.jpg",
+   "posts/mico-t3-3.jpg",
+   "posts/mico-t3-4.jpg",
+   "posts/mico-t3-5.jpg"
+  ],
+  "caption": "minha primeira entrevista de emprego em inglês, e eu suando antes mesmo de entrar na sala 😅\n\na capivara do lado estava tão calma que parecia de férias, aí ela me ofereceu um chá e disse pra eu respirar e soltar o bico\nfuncionou tão bem que eu quase dormi na sala de espera\n\ncomenta aí qual pergunta de entrevista mais te trava\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #ingles #entrevistadeemprego #inglesparatrabalho #falearara"
+ },
+ "rara-japao-visto": {
+  "images": [
+   "posts/rara-japao-visto-1.jpg",
+   "posts/rara-japao-visto-2.jpg",
+   "posts/rara-japao-visto-3.jpg",
+   "posts/rara-japao-visto-4.jpg",
+   "posts/rara-japao-visto-5.jpg",
+   "posts/rara-japao-visto-6.jpg"
+  ],
+  "caption": "o Japão abriu uma porta nova pra quem tem de 18 a 30 anos ✈️\n\na partir de hoje, brasileiros podem pedir o visto de férias-trabalho, que é gratuito e permite ficar até 1 ano por lá, trabalhando pra ajudar nos custos da viagem\n\nas regras completas estão no site da Embaixada do Japão, e as primeiras frases da viagem estão aqui no carrossel\n\nsalva pra treinar antes de pedir o seu\n\nArara vai ser sua nova professora de idiomas. Entre no bando, em breve tem novidade 🦜\n\n#aprenderidiomas #japones #workingholiday #intercambio #idiomas"
+ }
 }
