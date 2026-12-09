@@ -995,3 +995,4 @@ G15 italiano v2 (06/11/2026): rara_gesto_italiano_v2---ead3910f salva como gesto
 - Cenas-base regeradas em plano aberto (China, café sueco, trattoria, sofá) e poses; escala só se corrige gerando do zero.
 - story_manha_p2: topete vermelho corrigido por edição (original em `semana_30_06_gen/st_manha_p2_red.jpg`, não usar).
 - Posts: china-sem-visto, nobel-palavras, quiz-italiano, girias-coreano, revisao-domingo (dry-run OK). Stories 222-235 (dry-run OK em 222, 227, 235). Aguardando OK do Rodrigo; nada agendado. Mico T3 e Visto do Japão fora.
+- 09/12 (tarde): interior amarelo das asas corrigido para azul (regra da Rara) em qui_cafe_p4/p5/p6, sex_trat_p2/p3/p4 e st_carente_base, por edição (US$ ~0,07 cada; p3 precisou de 2 tentativas). Originais amarelos em `semana_30_06_gen/_amarelo_antes/`, não usar. Slides do Nobel, Quiz, Revisão e story 229 refeitos.
