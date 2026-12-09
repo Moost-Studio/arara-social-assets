@@ -42,12 +42,12 @@ def render(tag,slides):
 def nobel():
     LB=ds.label('Palavras do mundo'); b=lambda n,s: prep('nobel',n,s)
     def card(n,src,word,p,txt): return ('L',b(n,src),ds.zone(LB,ds.badge('Sueco'),big(word),pron(p),ds.card(txt))+ds.nav(),660)
-    S=[('L',b(1,'_escala/cafe_recorte_int.jpg'),ds.zone(LB,ds.title('Hoje o mundo olha pra <span class="hl">Estocolmo</span>'),ds.sub('Todo 10 de dezembro a maioria dos prêmios Nobel é entregue lá, então eu aproveitei pra aprender 4 palavras suecas'))+ds.nav(),660),
-     card(2,'_escala/cafe_int_p2b.jpg','FIKA','fíka','É a pausa pro café com um docinho, quase sempre acompanhada de conversa. Na Suécia, ela é sagrada no trabalho'),
-     card(3,'_escala/cafe_int_p3.jpg','LAGOM','lágom','Quer dizer na medida certa, nem muito nem pouco. É o jeito sueco de viver sem exagero'),
-     card(4,'_escala/cafe_int_p4.jpg','SMÖRGÅSBORD','smér-gos-bórd','É uma mesa farta de pratos frios e quentes, e em inglês a palavra virou sinônimo de muita variedade'),
-     card(5,'_escala/cafe_recorte_int.jpg','OMBUDSMAN','ómbuds-man','Essa você já conhece, porque ela veio do sueco e chegou até o português. Lá ela quer dizer representante'),
-     ('L',b(6,'_escala/cafe_int_p2b.jpg'),punch_css('L')+ds.zone(LB,ds.punch('Bora de novo?'),ds.sub('Repete as quatro em voz alta, porque o sueco tem uma melodia própria'),ds.cta('<b>Manda</b> pro amigo que vive fazendo fika no trabalho',ds.SEND)),660)]
+    S=[('L',b(1,'qui_cafe_base_v2.jpg'),ds.zone(LB,ds.title('Hoje o mundo olha pra <span class="hl">Estocolmo</span>'),ds.sub('Todo 10 de dezembro a maioria dos prêmios Nobel é entregue lá, então eu aproveitei pra aprender 4 palavras suecas'))+ds.nav(),660),
+     card(2,'qui_cafe_p2.jpg','FIKA','fíka','É a pausa pro café com um docinho, quase sempre acompanhada de conversa. Na Suécia, ela é sagrada no trabalho'),
+     card(3,'qui_cafe_p3.jpg','LAGOM','lágom','Quer dizer na medida certa, nem muito nem pouco. É o jeito sueco de viver sem exagero'),
+     card(4,'qui_cafe_p4.jpg','SMÖRGÅSBORD','smér-gos-bórd','É uma mesa farta de pratos frios e quentes, e em inglês a palavra virou sinônimo de muita variedade'),
+     card(5,'qui_cafe_p5.jpg','OMBUDSMAN','ómbuds-man','Essa você já conhece, porque ela veio do sueco e chegou até o português. Lá ela quer dizer representante'),
+     ('L',b(6,'qui_cafe_p6.jpg'),punch_css('L')+ds.zone(LB,ds.punch('Bora de novo?'),ds.sub('Repete as quatro em voz alta, porque o sueco tem uma melodia própria'),ds.cta('<b>Manda</b> pro amigo que vive fazendo fika no trabalho',ds.SEND)),660)]
     render('nobel-palavras',S)
 
 def quiz():
