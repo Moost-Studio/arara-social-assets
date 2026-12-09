@@ -42,7 +42,7 @@ def historia(k,theme,w,bg,txt,hx,cy,idx):
 PIN=lambda s: f'<span style="font-size:.52em;color:#C81E3A;display:block;margin-top:4px">{s}</span>'
 
 def diario_qua():
-    b1=bgv(G+'qua_china_v3_p4.jpg',G+'bgs_222.jpg'); b2=bgv(G+'qua_china_v3_p3.jpg',G+'bgs_223.jpg')
+    b1=full(G+'qua_china_st_p4.jpg',G+'bgs_222.jpg'); b2=full(G+'qua_china_st_p3.jpg',G+'bgs_223.jpg')
     diario('story-222',DARK,WD,b1,'Hoje eu contei no feed que brasileiro pode ir pra China sem visto até 2028, e aí o Raro me ligou lá do interior',1)
     diario('story-223',DARK,WD,b2,'Ele quer saber se dá pra pedir pamonha em mandarim. Eu expliquei que a frase do quanto custa resolve metade do problema, e a outra metade é achar pamonha na China',2)
 def bomdia_qui():
